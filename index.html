@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aex Studio - Soluciones digitales para tu negocio">
+    <title>Aex Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #0f0f0f;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, #111, #1e1e1e);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #00ff88;
+        }
+
+        header p {
+            color: #ccc;
+            margin-top: 0.5rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 5px 15px rgba(0, 255, 136, 0.3);
+        }
+
+        .card h2 {
+            color: #00ff88;
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 1rem 0;
+            color: #fff;
+        }
+
+        ul {
+            list-style: none;
+            text-align: left;
+            margin-top: 1rem;
+            color: #ddd;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: #00ff88;
+        }
+
+        .whatsapp-btn {
+            display: block;
+            background: #25D366;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            margin: 2rem auto;
+            width: 250px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+
+        .whatsapp-btn:hover {
+            background: #1ebe5d;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            color: #777;
+            font-size: 0.9rem;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Aex Studio</h1>
+        <p>Soluciones digitales para hacer crecer tu negocio 🚀</p>
+    </header>
+
+    <section class="container">
+        <div class="card">
+            <h2>Starter</h2>
+            <p class="price">$50 USD</p>
+            <ul>
+                <li>1 landing page</li>
+                <li>1 video corto</li>
+                <li>Logo básico</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Pro</h2>
+            <p class="price">$150 USD</p>
+            <ul>
+                <li>Web completa</li>
+                <li>2 videos</li>
+                <li>Branding completo</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Premium</h2>
+            <p class="price">$200 USD</p>
+            <ul>
+                <li>Web + Tienda</li>
+                <li>3 videos</li>
+                <li>Branding completo</li>
+                <li>Asesoría personalizada</li>
+            </ul>
+        </div>
+    </section>
+
+    <a href="https://wa.me/528671557917" class="whatsapp-btn" target="_blank">📲 Contáctanos en WhatsApp</a>
+
+    <footer>
+        &copy; 2025 Aex Studio. Todos los derechos reservados.
+    </footer>
+</body>
+</html>
